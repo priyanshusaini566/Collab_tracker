@@ -19,7 +19,7 @@ A modern, high-velocity agile project management prototype engineered specifical
    - Manage multiple sprint boards per workspace.
 
 2. **Interactive Task Board (Kanban & List)**:
-   - 4 Agile work stages: **Backlog**, **In Progress**, **Review**, and **Done**.
+   - 4 Agile work stages: **Backlog**, **In Progres**, **Review**, and **Done**.
    - Fluid HTML5 Drag & Drop + one-click **Quick Move** buttons for touchpad reliability.
    - Confetti particle celebration when cards reach **Done**!
    - Multi-filter toolbar: search by keyword, filter by assignee avatar, filter by priority, filter by tag.
